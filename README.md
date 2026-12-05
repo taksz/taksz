@@ -13,7 +13,7 @@
 
 Estou no **6º semestre de Ciência da Computação na UDF**, em Brasília, e procuro meu primeiro estágio em **dados, automação ou Python**.
 
-Comecei pela parte de redes e suporte técnico. Hoje meus projetos giram em torno de pegar dado bagunçado e transformar em algo útil: um alerta, um painel, uma API. Três deles têm demonstração no ar, e quase todos têm testes com pytest.
+Comecei pela parte de redes e suporte técnico. Hoje meus projetos giram em torno de pegar dado bagunçado e transformar em algo útil: um alerta, um painel, uma API. Quatro deles têm demonstração no ar, e quase todos têm testes com pytest.
 
 ```text
 foco      Python, automação e IA aplicada à análise de dados
@@ -27,6 +27,7 @@ base      redes de computadores (Cisco) e suporte técnico de TI
 
 | Projeto | O que faz | Feito com |
 |---|---|---|
+| [Radar de vagas](https://github.com/taksz/radar-vagas) · [demo](https://taksz.github.io/radar-vagas/) | Coleta todo dia vagas de estágio e júnior em dados, automação, Python e TI, guarda o histórico e publica uma página com filtros | Python, GitHub Actions, pytest |
 | [Gestor de anúncios](https://github.com/taksz/portfolio-dados/tree/main/gestor-anuncios) · [demo](https://gestor-anuncios-6xy4.onrender.com) | Acompanha anúncios de veículos de revendas, junta o mesmo carro pela placa e compara o preço com a tabela FIPE | FastAPI, SQLite |
 | [Rastreador de preços](https://github.com/taksz/portfolio-dados/tree/main/rastreador-precos) · [demo](https://rastreador-precos-4zyj.onrender.com) | Monitora preços na web, guarda o histórico e avisa quando o valor cai abaixo de um limite | Python, scraping, SQLite |
 | [Encurtador de URL](https://github.com/taksz/portfolio-dados/tree/main/encurtador-url) · [demo](https://encurtador-url-amgn.onrender.com) | Encurta links e mostra cliques por dia, navegador, sistema e origem | FastAPI |
