@@ -28,9 +28,9 @@ base      redes de computadores (Cisco) e suporte técnico de TI
 | Projeto | O que faz | Feito com |
 |---|---|---|
 | [Radar de vagas](https://github.com/taksz/radar-vagas) · [demo](https://taksz.github.io/radar-vagas/) | Coleta todo dia vagas de estágio e júnior em dados, automação, Python e TI, guarda o histórico e publica uma página com filtros | Python, GitHub Actions, pytest |
-| [Gestor de anúncios](https://github.com/taksz/portfolio-dados/tree/main/gestor-anuncios) · [demo](https://gestor-anuncios-6xy4.onrender.com) | Acompanha anúncios de veículos de revendas, junta o mesmo carro pela placa e compara o preço com a tabela FIPE | FastAPI, SQLite |
-| [Rastreador de preços](https://github.com/taksz/portfolio-dados/tree/main/rastreador-precos) · [demo](https://rastreador-precos-4zyj.onrender.com) | Monitora preços na web, guarda o histórico e avisa quando o valor cai abaixo de um limite | Python, scraping, SQLite |
-| [Encurtador de URL](https://github.com/taksz/portfolio-dados/tree/main/encurtador-url) · [demo](https://encurtador-url-amgn.onrender.com) | Encurta links e mostra cliques por dia, navegador, sistema e origem | FastAPI |
+| [Gestor de anúncios](https://github.com/taksz/gestor-anuncios) · [demo](https://gestor-anuncios-6xy4.onrender.com) | Acompanha anúncios de veículos de revendas, junta o mesmo carro pela placa e compara o preço com a tabela FIPE | FastAPI, SQLite |
+| [Rastreador de preços](https://github.com/taksz/rastreador-precos) · [demo](https://rastreador-precos-4zyj.onrender.com) | Monitora preços na web, guarda o histórico e avisa quando o valor cai abaixo de um limite | Python, scraping, SQLite |
+| [Encurtador de URL](https://github.com/taksz/encurtador-url) · [demo](https://encurtador-url-amgn.onrender.com) | Encurta links e mostra cliques por dia, navegador, sistema e origem | FastAPI |
 | [Análise de vendas](https://github.com/taksz/portfolio-dados/tree/main/analise-vendas) | Consultas SQL, análise com pandas, comparação com dados do IBGE e dashboard | SQL, pandas, Power BI |
 | [Filtragem de mensagens](https://github.com/taksz/SE-filtragem-de-mensagens) | Sistema especialista que classifica mensagens em phishing, spam ou seguro, combinando regras com machine learning (trabalho em grupo) | Python, scikit-learn |
 | [Gerenciador de notas](https://github.com/taksz/Sistema-gerenciador-de-notas-) | Cadastro, busca e estatísticas de notas de uma turma, com exportação para CSV | Python, pytest |
